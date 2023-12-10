@@ -1,9 +1,5 @@
 ### himekuri
 
-HEAD: 0.1.10.rc1 = GitHub_VERSION: v1.0.10.rc1
-
-※ 0日を年の瀬、1日を新年の挨拶にしました。
-
 > 日めくり数え番号 : 0.1.9 = GitHub_VERSION: v1.0.9
 
 ```markdown
